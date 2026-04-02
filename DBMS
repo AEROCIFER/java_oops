@@ -1,0 +1,24 @@
+--CREATE TABLE EMP1 (ID Number(2), Name Varchar2(10), Basic Number(6,2), Designation Varchar2(10));
+--ALTER TABLE EMP1 modify (Basic Number(6));
+--ALTER TABLE EMP1 modify (Name Varchar2(15));
+--CREATE TABLE EMP1_trainee As Select * From EMP1
+--ALTER TABLE EMP1 ADD column Age Number(2); 
+--INSERT INTO EMP1 VALUES(1, 'Rohit', 6700, 'Manager', 24);
+--INSERT INTO EMP1 VALUES(2, 'Sunil', 6200, 'Engineer', 27);
+--INSERT INTO EMP1 VALUES(3, 'Payal', 6300, 'Engineer', 25);
+--INSERT INTO EMP1 VALUES(4, 'Kunal', 6700, 'Trainee', 28);
+--INSERT INTO EMP1 VALUES(5, 'Sunita', 6230, 'Manager', 26);
+--INSERT INTO EMP1 VALUES(6, 'Bimal', 7000, 'Trainee', 25);
+--ALTER TABLE EMP1_trainee ADD column Age Number(2);
+--INSERT INTO EMP1_trainee (ID , Name, Basic, Designation, Age) Select * From EMP1 WHERE Designation = 'Trainee';
+--ALTER TABLE EMP1 ADD column DOJ Date;
+--UPDATE EMP1 SET Skills = "C++" , DOJ = '2005-12-25' WHERE ID = 1;
+--UPDATE EMP1 SET Skills = "Akdom porena" , DOJ = '2005-12-25' WHERE ID = 2;
+--UPDATE EMP1 SET Skills = "Bishal Pore" , DOJ = '2005-12-25' WHERE ID = 3;
+--UPDATE EMP1 SET Skills = "Saradin pore" , DOJ = '2005-12-25' WHERE ID = 4;
+--UPDATE EMP1 SET Skills = "Pore Ulte jache" , DOJ = '2005-12-25' WHERE ID = 5;
+--UPDATE EMP1 SET Skills = "Porasona korena" , DOJ = '2005-12-25' WHERE ID = 6;
+--UPDATE EMP1_trainee SET Designation = "Programmer_Trainee" WHERE ID = 6;
+--UPDATE EMP1_trainee SET Designation = "Programmer_Trainee" WHERE ID = 4;
+--UPDATE EMP1 SET Basic = Basic + 500 WHERE DESIGNATION = "Engineer";
+
